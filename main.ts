@@ -15,7 +15,7 @@ const ENTRY = `THE ESPRESSO SUN
 3. Lay it paste-side down in a dry pan over medium heat (or under the broiler) for 60-90 seconds, until the sugar bubbles into a bitter-sweet, glass-like caramel crust.
 4. Rest 30 seconds so the shell hardens into a crackling glaze.
 
-One bite: dark, buttery, faintly bitter — a coffee-shop dessert hiding on a slice of toast.
+One bite: dark, buttery, faintly bitter — a coffee-shop dessert hiding on a slice of toast, gone in three bites.
 `;
 
 mkdirSync("/output", { recursive: true });
